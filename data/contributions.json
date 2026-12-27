@@ -2,41 +2,6 @@
  "user": "joaocaironedev",
  "days": [
   {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-28",
    "level": 0,
    "count": 0
@@ -1853,20 +1818,25 @@
   },
   {
    "date": "2026-12-26",
+   "level": 2,
+   "count": 16
+  },
+  {
+   "date": "2026-12-27",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 1573,
-  "current_streak": 33,
-  "longest_streak": 33,
+  "total": 1589,
+  "current_streak": 34,
+  "longest_streak": 34,
   "best_day": {
    "date": "2026-12-24",
    "level": 4,
    "count": 50
   },
-  "active_days": 97,
+  "active_days": 98,
   "monthly": {
    "2025-12": 0,
    "2026-01": 0,
@@ -1880,7 +1850,7 @@
    "2026-09": 212,
    "2026-10": 497,
    "2026-11": 374,
-   "2026-12": 454
+   "2026-12": 470
   }
  }
 }
